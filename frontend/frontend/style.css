@@ -1,0 +1,35 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f6fc;
+    text-align: center;
+}
+
+header {
+    background: #1455a0;
+    color: white;
+    padding: 30px;
+}
+
+main {
+    margin: 50px auto;
+    padding: 25px;
+}
+
+a {
+    display: inline-block;
+    background: #1455a0;
+    color: white;
+    padding: 14px 20px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+a:hover {
+    background: #0b3265;
+}
